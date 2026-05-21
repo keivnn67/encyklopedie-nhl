@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eeeeee;
+  margin: 0;
+}
+
+header {
+  background-color: #111111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+nav {
+  background-color: #333333;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 8px;
+  text-decoration: none;
+}
+
+main {
+  background-color: white;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #cccccc;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #999999;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+}
